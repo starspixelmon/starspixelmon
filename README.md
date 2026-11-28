@@ -10,7 +10,7 @@ O grande diferencial do servidor são os **Starians**: espécies originais criad
 
 - **Starian Dex**: os Starians do servidor, com arte, sprites e uma página para cada um.
 - **Loja**: destaques da temporada, chaves das caixas, Star Coins e Star Tokens. Toda compra é feita na loja oficial e chega no jogo pelo Correio.
-- **VIPs**: os planos Lunar, Solar, Astral, Cosmo e Estelar, com os kits de cada um.
+- **VIPs**: os planos Lunar, Solar, Astral, Cosmo e Estelar, com os kits de cada um. Os preços ficam só na loja oficial (CentralCart). Na fase Beta, o Lunar aparece como "Liberado após o Beta".
 - **Eventos**: o torneio em destaque, com prêmios e regras.
 - **Comunidade**: redes sociais e o Discord.
 - **Como jogar**: o passo a passo para entrar, o guia do mapa, a Área Estelar e os sistemas do servidor.

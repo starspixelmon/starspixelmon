@@ -136,7 +136,13 @@ def ler(p):
 ITENS_HIFEN = {'Heavy Duty Boots': 'Heavy-Duty Boots', 'King S Rock': "King's Rock"}   # grafia oficial
 
 
+# itens do Minecraft (não do Pixelmon) aparecem com o nome do jogo em português
+ITENS_MINECRAFT = {'minecraft:diamond_block': 'Bloco de Diamante'}
+
+
 def nome_item(i):
+    if i in ITENS_MINECRAFT:
+        return ITENS_MINECRAFT[i]
     nome = ' '.join(w.capitalize() for w in (i or '').split(':')[-1].split('_')) if i else ''
     return ITENS_HIFEN.get(nome, nome)
 

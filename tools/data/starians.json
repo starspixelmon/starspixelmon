@@ -235,8 +235,7 @@
         ]
       ],
       "compra": {
-        "rotulo": "Ver o Passe Premium",
-        "loja": "passe"
+        "rotulo": "Premium grátis no Beta"
       }
     },
     {
@@ -311,6 +310,92 @@
           "Selvagem",
           "img/sprites/shiny/verdragu-selvagem.webp"
         ]
+      ]
+    },
+    {
+      "id": "diamore",
+      "nome": "Diamore",
+      "cor": "sky",
+      "arte": {
+        "src": "img/starians/diamore.webp",
+        "w": 733,
+        "h": 733
+      },
+      "tags": [
+        [
+          "Comum",
+          "sky"
+        ]
+      ],
+      "resumo": "Come diamantes nas profundezas.",
+      "texto": "Vive nas profundezas, onde se alimenta de diamantes. Evolui para o Diamunch.",
+      "seo": "Diamore é um Starian comum do tipo Pedra do Stars Pixelmon. Vive nas profundezas e come diamantes. Veja sprites normal e shiny.",
+      "ficha": [
+        [
+          "Categoria",
+          "Comum"
+        ],
+        [
+          "Linha evolutiva",
+          "Diamore e Diamunch"
+        ]
+      ],
+      "sprites": [
+        [
+          "Normal",
+          "img/sprites/diamore.webp"
+        ],
+        [
+          "Shiny",
+          "img/sprites/shiny/diamore.webp"
+        ]
+      ],
+      "familia": [
+        "diamore",
+        "diamunch"
+      ]
+    },
+    {
+      "id": "diamunch",
+      "nome": "Diamunch",
+      "cor": "sky",
+      "arte": {
+        "src": "img/starians/diamunch.webp",
+        "w": 801,
+        "h": 801
+      },
+      "tags": [
+        [
+          "Comum",
+          "sky"
+        ]
+      ],
+      "resumo": "Punhos lapidados em diamante.",
+      "texto": "A evolução do Diamore. Seus punhos foram lapidados com o mais puro diamante.",
+      "seo": "Diamunch é a evolução do Diamore no Stars Pixelmon: um Starian dos tipos Pedra e Lutador, com punhos de diamante. Veja sprites normal e shiny.",
+      "ficha": [
+        [
+          "Categoria",
+          "Comum"
+        ],
+        [
+          "Linha evolutiva",
+          "Diamore e Diamunch"
+        ]
+      ],
+      "sprites": [
+        [
+          "Normal",
+          "img/sprites/diamunch.webp"
+        ],
+        [
+          "Shiny",
+          "img/sprites/shiny/diamunch.webp"
+        ]
+      ],
+      "familia": [
+        "diamore",
+        "diamunch"
       ]
     }
   ]

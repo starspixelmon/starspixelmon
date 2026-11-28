@@ -2358,5 +2358,615 @@
         "texto": "Owlith @ Leftovers / Heavy-Duty Boots\nAbility: Night Guardian\nEVs: 252 HP / 140 Def / 112 Spe\nTera Type: Steel\nTimid / Bold Nature\n- Calm Mind\n- Stored Power\n- Owl Eyes\n- Roost / Substitute"
       }
     ]
+  },
+  "diamore": {
+    "pokedex": "Encontrado nas profundezas se alimentando de diamantes, esta pequena criatura possui um apetite insaciável por pedras preciosas.",
+    "categoria": "Diamante",
+    "tipos": [
+      {
+        "nome": "Pedra",
+        "id": "rock"
+      }
+    ],
+    "atributos": [
+      {
+        "nome": "HP",
+        "valor": 60
+      },
+      {
+        "nome": "Atk",
+        "valor": 68
+      },
+      {
+        "nome": "Def",
+        "valor": 67
+      },
+      {
+        "nome": "SpA",
+        "valor": 40
+      },
+      {
+        "nome": "SpD",
+        "valor": 67
+      },
+      {
+        "nome": "Spe",
+        "valor": 48
+      }
+    ],
+    "total": 350,
+    "fraquezas": [
+      {
+        "rotulo": "Fraco (2×)",
+        "tipos": [
+          {
+            "nome": "Água",
+            "id": "water"
+          },
+          {
+            "nome": "Planta",
+            "id": "grass"
+          },
+          {
+            "nome": "Lutador",
+            "id": "fighting"
+          },
+          {
+            "nome": "Terrestre",
+            "id": "ground"
+          },
+          {
+            "nome": "Aço",
+            "id": "steel"
+          }
+        ]
+      },
+      {
+        "rotulo": "Resiste (½×)",
+        "tipos": [
+          {
+            "nome": "Normal",
+            "id": "normal"
+          },
+          {
+            "nome": "Fogo",
+            "id": "fire"
+          },
+          {
+            "nome": "Venenoso",
+            "id": "poison"
+          },
+          {
+            "nome": "Voador",
+            "id": "flying"
+          }
+        ]
+      }
+    ],
+    "habilidades": [
+      {
+        "nome": "Sturdy",
+        "propria": false,
+        "efeito": "Com a vida cheia, não é derrotado com um golpe só.",
+        "slot": "Habilidade"
+      },
+      {
+        "nome": "Rock Head",
+        "propria": false,
+        "efeito": "Não sofre dano de recuo.",
+        "slot": "Oculta"
+      }
+    ],
+    "golpe_exclusivo": null,
+    "evolui_para": [
+      {
+        "nome": "Diamunch",
+        "como": "Usar Bloco de Diamante"
+      }
+    ],
+    "spawns": [
+      {
+        "onde": "No subterrâneo, altura Y … a 30",
+        "niveis": "5 a 20"
+      }
+    ],
+    "dados": [
+      [
+        "Altura",
+        "0,77 m"
+      ],
+      [
+        "Peso",
+        "12,0 kg"
+      ],
+      [
+        "Taxa de captura",
+        "25"
+      ],
+      [
+        "Crescimento",
+        "Médio-rápido"
+      ],
+      [
+        "EVs ao derrotar",
+        "2 Def"
+      ],
+      [
+        "Gênero",
+        "75% macho"
+      ],
+      [
+        "Grupo de ovo",
+        "Mineral e Humanoide"
+      ],
+      [
+        "Ciclos de ovo",
+        "20"
+      ]
+    ],
+    "golpes_nivel": [
+      {
+        "nivel": "1",
+        "golpes": [
+          "Tackle",
+          "Harden"
+        ]
+      },
+      {
+        "nivel": "5",
+        "golpes": [
+          "Smack Down"
+        ]
+      },
+      {
+        "nivel": "9",
+        "golpes": [
+          "Rock Polish"
+        ]
+      },
+      {
+        "nivel": "13",
+        "golpes": [
+          "Stealth Rock"
+        ]
+      },
+      {
+        "nivel": "16",
+        "golpes": [
+          "Stomp"
+        ]
+      },
+      {
+        "nivel": "20",
+        "golpes": [
+          "Rollout"
+        ]
+      },
+      {
+        "nivel": "21",
+        "golpes": [
+          "Dig"
+        ]
+      },
+      {
+        "nivel": "27",
+        "golpes": [
+          "Power Gem"
+        ]
+      },
+      {
+        "nivel": "32",
+        "golpes": [
+          "Zen Headbutt"
+        ]
+      },
+      {
+        "nivel": "39",
+        "golpes": [
+          "Protect"
+        ]
+      },
+      {
+        "nivel": "44",
+        "golpes": [
+          "Dazzling Gleam"
+        ]
+      },
+      {
+        "nivel": "48",
+        "golpes": [
+          "Iron Head"
+        ]
+      },
+      {
+        "nivel": "55",
+        "golpes": [
+          "Head Smash"
+        ]
+      }
+    ],
+    "golpes_ovo": [
+      "Knock Off",
+      "Vacuum Wave"
+    ],
+    "golpes_tutor": [],
+    "golpes_tm": [
+      "Body Slam",
+      "Bulldoze",
+      "Curse",
+      "Dazzling Gleam",
+      "Dig",
+      "Double-Edge",
+      "Endure",
+      "Facade",
+      "Heavy Slam",
+      "Iron Defense",
+      "Iron Head",
+      "Mud-Slap",
+      "Power Gem",
+      "Protect",
+      "Rest",
+      "Rock Blast",
+      "Rock Slide",
+      "Rock Tomb",
+      "Sand Tomb",
+      "Sandstorm",
+      "Scary Face",
+      "Sleep Talk",
+      "Smack Down",
+      "Stealth Rock",
+      "Stomping Tantrum",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Tera Blast",
+      "Toxic",
+      "Zen Headbutt"
+    ],
+    "builds": []
+  },
+  "diamunch": {
+    "pokedex": "Com uma determinação dura como pedra e uma vontade de lutar, seus punhos foram lapidados com o mais puro diamante.",
+    "categoria": "Diamante",
+    "tipos": [
+      {
+        "nome": "Pedra",
+        "id": "rock"
+      },
+      {
+        "nome": "Lutador",
+        "id": "fighting"
+      }
+    ],
+    "atributos": [
+      {
+        "nome": "HP",
+        "valor": 80
+      },
+      {
+        "nome": "Atk",
+        "valor": 110
+      },
+      {
+        "nome": "Def",
+        "valor": 85
+      },
+      {
+        "nome": "SpA",
+        "valor": 70
+      },
+      {
+        "nome": "SpD",
+        "valor": 85
+      },
+      {
+        "nome": "Spe",
+        "valor": 70
+      }
+    ],
+    "total": 500,
+    "fraquezas": [
+      {
+        "rotulo": "Fraco (2×)",
+        "tipos": [
+          {
+            "nome": "Água",
+            "id": "water"
+          },
+          {
+            "nome": "Planta",
+            "id": "grass"
+          },
+          {
+            "nome": "Lutador",
+            "id": "fighting"
+          },
+          {
+            "nome": "Terrestre",
+            "id": "ground"
+          },
+          {
+            "nome": "Psíquico",
+            "id": "psychic"
+          },
+          {
+            "nome": "Aço",
+            "id": "steel"
+          },
+          {
+            "nome": "Fada",
+            "id": "fairy"
+          }
+        ]
+      },
+      {
+        "rotulo": "Resiste (½×)",
+        "tipos": [
+          {
+            "nome": "Normal",
+            "id": "normal"
+          },
+          {
+            "nome": "Fogo",
+            "id": "fire"
+          },
+          {
+            "nome": "Venenoso",
+            "id": "poison"
+          },
+          {
+            "nome": "Inseto",
+            "id": "bug"
+          },
+          {
+            "nome": "Pedra",
+            "id": "rock"
+          },
+          {
+            "nome": "Sombrio",
+            "id": "dark"
+          }
+        ]
+      }
+    ],
+    "habilidades": [
+      {
+        "nome": "Sturdy",
+        "propria": false,
+        "efeito": "Com a vida cheia, não é derrotado com um golpe só.",
+        "slot": "Habilidade"
+      },
+      {
+        "nome": "Rock Head",
+        "propria": false,
+        "efeito": "Não sofre dano de recuo.",
+        "slot": "Oculta"
+      }
+    ],
+    "golpe_exclusivo": null,
+    "evolui_para": [],
+    "spawns": [],
+    "dados": [
+      [
+        "Altura",
+        "1,80 m"
+      ],
+      [
+        "Peso",
+        "58,0 kg"
+      ],
+      [
+        "Taxa de captura",
+        "75"
+      ],
+      [
+        "Crescimento",
+        "Médio-rápido"
+      ],
+      [
+        "EVs ao derrotar",
+        "3 Atk"
+      ],
+      [
+        "Gênero",
+        "75% macho"
+      ],
+      [
+        "Grupo de ovo",
+        "Mineral e Humanoide"
+      ],
+      [
+        "Ciclos de ovo",
+        "25"
+      ]
+    ],
+    "golpes_nivel": [
+      {
+        "nivel": "1",
+        "golpes": [
+          "Tackle",
+          "Harden"
+        ]
+      },
+      {
+        "nivel": "3",
+        "golpes": [
+          "Smack Down"
+        ]
+      },
+      {
+        "nivel": "8",
+        "golpes": [
+          "Rock Polish"
+        ]
+      },
+      {
+        "nivel": "12",
+        "golpes": [
+          "Stealth Rock"
+        ]
+      },
+      {
+        "nivel": "15",
+        "golpes": [
+          "Stomp"
+        ]
+      },
+      {
+        "nivel": "18",
+        "golpes": [
+          "Rollout"
+        ]
+      },
+      {
+        "nivel": "21",
+        "golpes": [
+          "Dig"
+        ]
+      },
+      {
+        "nivel": "25",
+        "golpes": [
+          "Power Gem"
+        ]
+      },
+      {
+        "nivel": "29",
+        "golpes": [
+          "Zen Headbutt"
+        ]
+      },
+      {
+        "nivel": "33",
+        "golpes": [
+          "Protect"
+        ]
+      },
+      {
+        "nivel": "36",
+        "golpes": [
+          "Dazzling Gleam"
+        ]
+      },
+      {
+        "nivel": "40",
+        "golpes": [
+          "Iron Head"
+        ]
+      },
+      {
+        "nivel": "44",
+        "golpes": [
+          "Drain Punch"
+        ]
+      },
+      {
+        "nivel": "48",
+        "golpes": [
+          "Blaze Kick"
+        ]
+      },
+      {
+        "nivel": "50",
+        "golpes": [
+          "Head Smash"
+        ]
+      },
+      {
+        "nivel": "55",
+        "golpes": [
+          "High Jump Kick"
+        ]
+      },
+      {
+        "nivel": "60",
+        "golpes": [
+          "Close Combat"
+        ]
+      }
+    ],
+    "golpes_ovo": [
+      "Knock Off",
+      "Vacuum Wave",
+      "Wild Charge",
+      "Wood Hammer"
+    ],
+    "golpes_tutor": [],
+    "golpes_tm": [
+      "Body Press",
+      "Body Slam",
+      "Brick Break",
+      "Bulk Up",
+      "Bulldoze",
+      "Close Combat",
+      "Curse",
+      "Dazzling Gleam",
+      "Dig",
+      "Double-Edge",
+      "Drain Punch",
+      "Earthquake",
+      "Endure",
+      "Facade",
+      "Fire Punch",
+      "Flash Cannon",
+      "Focus Blast",
+      "Focus Punch",
+      "Giga Impact",
+      "Heavy Slam",
+      "High Horsepower",
+      "Ice Punch",
+      "Iron Defense",
+      "Iron Head",
+      "Low Kick",
+      "Low Sweep",
+      "Metal Claw",
+      "Mud-Slap",
+      "Poison Jab",
+      "Power Gem",
+      "Protect",
+      "Rest",
+      "Reversal",
+      "Rock Blast",
+      "Rock Slide",
+      "Rock Tomb",
+      "Sand Tomb",
+      "Sandstorm",
+      "Scary Face",
+      "Shadow Claw",
+      "Sleep Talk",
+      "Smack Down",
+      "Stealth Rock",
+      "Steel Beam",
+      "Stomping Tantrum",
+      "Stone Edge",
+      "Substitute",
+      "Swift",
+      "Swords Dance",
+      "Take Down",
+      "Taunt",
+      "Tera Blast",
+      "Throat Chop",
+      "Thunder Punch",
+      "Toxic",
+      "X-Scissor",
+      "Zen Headbutt"
+    ],
+    "builds": [
+      {
+        "titulo": "Diamond Fighter",
+        "item": "Air Balloon / Ability Shield",
+        "habilidade": "Rock Head",
+        "natureza": "Jolly (+Spe −SpA) / Adamant (+Atk −SpA)",
+        "evs": "140 HP / 252 Atk / 116 Spe",
+        "ivs": "",
+        "golpes": [
+          "Close Combat",
+          "Head Smash",
+          "Swords Dance",
+          "Rock Polish"
+        ],
+        "texto": "Diamunch @ Air Balloon / Ability Shield\nAbility: Rock Head\nEVs: 140 HP / 252 Atk / 116 Spe\nTera Type: Ghost\nJolly / Adamant Nature\n- Close Combat\n- Head Smash\n- Swords Dance\n- Rock Polish"
+      }
+    ]
   }
 }

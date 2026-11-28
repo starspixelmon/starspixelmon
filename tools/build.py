@@ -26,7 +26,7 @@ import re
 from pathlib import Path
 
 SITE_URL = 'https://starspixelmon.com.br'   # domínio oficial (canonical, sitemap, Open Graph)
-VERSION = '78'                                # suba ao alterar css/style.css ou js/*.js
+VERSION = '81'                                # suba ao alterar css/style.css ou js/*.js
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT                                   # o site fica na raiz do projeto (pronto para GitHub Pages)
@@ -271,11 +271,17 @@ def starian_page(s, lista, fichas=None):
     compra = ''
     if s.get('compra'):
         c = s['compra']
-        compra = f'''
+        if c.get('loja'):
+            compra = f'''
         <p class="btn-row">
           <a class="btn btn--play" href="/#loja" data-loja="{c["loja"]}">
             <svg aria-hidden="true"><use href="#i-cart"/></svg>{esc(c["rotulo"])}
           </a>
+        </p>'''
+        else:                            # sem "loja": só um aviso com cara de botão (ex.: Premium grátis no Beta)
+            compra = f'''
+        <p class="btn-row">
+          <span class="btn btn--play btn--static">{esc(c["rotulo"])}</span>
         </p>'''
     familia = ''
     if s.get('familia'):

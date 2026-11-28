@@ -43,9 +43,9 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/jersey-10-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/css/style.css?v=78">
+<link rel="stylesheet" href="/css/style.css?v=81">
 <script>document.documentElement.classList.add('js');</script>
-<script src="/js/transicoes.js?v=78"></script>
+<script src="/js/transicoes.js?v=81"></script>
 <!-- /@head -->
     <script type="application/ld+json">
 {
@@ -352,6 +352,34 @@
                 <p>Veja de perto no Museu, no Spawn.</p>
               </div>
             </li>
+            <li class="starian tile tile--sky" data-group="comum">
+              <div class="starian__art"><img src="/img/starians/diamore.webp"
+                  srcset="/img/starians/diamore-480.webp 480w, /img/starians/diamore.webp 733w"
+                  sizes="(min-width: 1080px) 17rem, (min-width: 760px) 31vw, 46vw" width="733" height="733"
+                  alt="Diamore" loading="lazy" decoding="async"><img class="starian__sprite px"
+                  src="/img/sprites/diamore.webp" width="32" height="32" alt=""></div>
+              <div class="starian__body">
+                <h3><a class="starian__link" href="/starians/diamore">Diamore</a></h3>
+                <ul class="badges">
+                  <li class="badge badge--sky">Comum</li>
+                </ul>
+                <p>Come diamantes nas profundezas.</p>
+              </div>
+            </li>
+            <li class="starian tile tile--sky" data-group="comum">
+              <div class="starian__art"><img src="/img/starians/diamunch.webp"
+                  srcset="/img/starians/diamunch-480.webp 480w, /img/starians/diamunch.webp 801w"
+                  sizes="(min-width: 1080px) 17rem, (min-width: 760px) 31vw, 46vw" width="801" height="801"
+                  alt="Diamunch" loading="lazy" decoding="async"><img class="starian__sprite px"
+                  src="/img/sprites/diamunch.webp" width="32" height="32" alt=""></div>
+              <div class="starian__body">
+                <h3><a class="starian__link" href="/starians/diamunch">Diamunch</a></h3>
+                <ul class="badges">
+                  <li class="badge badge--sky">Comum</li>
+                </ul>
+                <p>A evolução do Diamore, com punhos de diamante.</p>
+              </div>
+            </li>
             <!-- em breve: silhuetas sem nome, para não estragar as revelações -->
             <li class="starian starian--soon tile tile--indigo" data-group="embreve">
               <div class="starian__art"><img src="/img/starians/em-breve-1.webp" width="438" height="560"
@@ -375,26 +403,6 @@
             </li>
             <li class="starian starian--soon tile tile--indigo" data-group="embreve">
               <div class="starian__art"><img src="/img/starians/em-breve-3.webp" width="560" height="560"
-                  alt="Silhueta de um Starian ainda não revelado" loading="lazy" decoding="async"></div>
-              <div class="starian__body">
-                <h3>???</h3>
-                <ul class="badges">
-                  <li class="badge badge--violet">Em breve</li>
-                </ul>
-              </div>
-            </li>
-            <li class="starian starian--soon tile tile--indigo" data-group="embreve">
-              <div class="starian__art"><img src="/img/starians/em-breve-4.webp" width="560" height="560"
-                  alt="Silhueta de um Starian ainda não revelado" loading="lazy" decoding="async"></div>
-              <div class="starian__body">
-                <h3>???</h3>
-                <ul class="badges">
-                  <li class="badge badge--violet">Em breve</li>
-                </ul>
-              </div>
-            </li>
-            <li class="starian starian--soon tile tile--indigo" data-group="embreve">
-              <div class="starian__art"><img src="/img/starians/em-breve-5.webp" width="560" height="560"
                   alt="Silhueta de um Starian ainda não revelado" loading="lazy" decoding="async"></div>
               <div class="starian__body">
                 <h3>???</h3>
@@ -437,9 +445,7 @@
                 <p class="offer__kicker">Temporada Selvagem</p>
                 <h3>Passe de Batalha</h3>
                 <p>Grátis para todos. O Premium dá mais recompensas.</p>
-                <p class="offer__foot"><a class="btn btn--play btn--sm" href="#loja" data-loja="passe">Garantir o Passe<svg aria-hidden="true">
-                      <use href="#i-arrow" />
-                    </svg></a></p>
+                <p class="offer__foot"><span class="btn btn--play btn--sm btn--static">Premium grátis no Beta</span></p>
               </div>
             </li>
             <li class="offer tile tile--violet" data-reveal>
@@ -599,11 +605,13 @@
               Toque num kit para ampliar.</p>
           </header>
           <ul class="vips" data-carousel aria-label="Planos VIP">
-            <li class="vip tile tile--sky">
+            <!-- VIP Lunar: aparece no site, mas só é vendido depois da fase Beta (sem botão de compra) -->
+            <li class="vip vip--soon tile tile--sky">
               <img class="vip__badge" src="/img/vip/lunar.webp" width="400" height="400" alt="" loading="lazy"
                 decoding="async">
               <h3>Lunar</h3>
               <p class="vip__period">Mensal</p>
+              <p class="price price--soon">Após o Beta</p>
               <ul class="vip__perks">
                 <li><img class="px" src="/img/px/chave-shiny.webp" width="16" height="16" alt="">Chave de Shiny no mensal
                 </li>
@@ -623,7 +631,7 @@
                     src="/img/kits/lunar-mensal.webp" width="528" height="234" alt="Kit mensal Lunar" loading="lazy"
                     decoding="async"></button>
               </div>
-              <a class="btn btn--play btn--sm vip__cta" href="#vips" data-loja="vip-lunar">Garantir o Lunar</a>
+              <p class="btn btn--sm vip__cta vip__cta--soon" aria-disabled="true">Liberado após o Beta</p>
             </li>
             <li class="vip tile tile--gold">
               <img class="vip__badge" src="/img/vip/solar.webp" width="400" height="400" alt="" loading="lazy"
@@ -807,7 +815,7 @@
                 <div class="info__head"><img class="px" src="/img/px/arena.webp" width="16" height="16" alt="">
                   <h3>Quem joga</h3>
                 </div>
-                <p>VIPs e o TOP 5 de Star Points.</p>
+                <p>VIPs e o TOP 8 de Star Points. Empate: quem tiver mais Star Coins.</p>
               </li>
               <li class="info tile tile--violet" data-reveal>
                 <div class="info__head"><img class="px" src="/img/px/relogio.webp" width="16" height="16" alt="">
@@ -1042,8 +1050,8 @@
     </dialog>
 
     <!-- @scripts -->
-<script src="/js/space.js?v=78" defer></script>
-<script src="/js/main.js?v=78" defer></script>
+<script src="/js/space.js?v=81" defer></script>
+<script src="/js/main.js?v=81" defer></script>
 <!-- /@scripts -->
   </body>
 

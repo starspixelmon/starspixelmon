@@ -251,6 +251,8 @@ main, .site-header, .footer { position: relative; z-index: 1; }
 .btn--discord { color: #fff; background: #5865f2; box-shadow: 0 0 0 3px var(--ink), 0 6px 0 3px var(--ink); }
 .btn--discord:hover { transform: translateY(-3px); background: #4752c4; }   /* clarear derrubaria o contraste do texto */
 .btn--sm { min-height: 2.5rem; padding: .5rem 1rem; font-size: .95rem; }
+/* aviso com cara de botão, sem link (ex.: "Premium grátis no Beta"): não reage ao mouse */
+.btn--static, .btn--static:hover, .btn--static:active { cursor: default; transform: none; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; }
 .link-more {
   display: inline-flex;
@@ -1385,6 +1387,8 @@ main { view-transition-name: page; }
 }
 .vip__cta { font-size: clamp(.72rem, 8.4cqi, .95rem); }   /* rótulo do VIP não tem seta: cabe letra maior */
 .vip__kits + .vip__cta { margin-top: var(--s-2); }   /* na Loja os kits já descem para o rodapé */
+/* VIP que ainda não está à venda (ex.: Lunar durante o Beta): parece botão, mas não é clicável */
+.vip__cta--soon { color: var(--lilac); background: var(--indigo); box-shadow: 0 0 0 3px var(--ink), 0 6px 0 3px var(--ink); cursor: default; }
 .community__card > .btn:last-child { margin-top: auto; }
 
 /* ══════════ ÁREA ESTELAR: bento ══════════
