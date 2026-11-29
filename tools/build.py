@@ -28,7 +28,6 @@ from pathlib import Path
 SITE_URL = 'https://starspixelmon.com.br'   # domínio oficial (canonical, sitemap, Open Graph)
 VERSION = '81'                                # suba ao alterar css/style.css ou js/*.js
 
-DEX_INICIO = 2000                             # número na Dex do 1º Starian da lista (os demais seguem a ordem de starians.json)
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT                                   # o site fica na raiz do projeto (pronto para GitHub Pages)
@@ -237,7 +236,7 @@ def ficha_html(s, f, fichas):
 
 def starian_page(s, lista, fichas=None):
     pos = lista.index(s)
-    numero = DEX_INICIO + pos
+    numero = s['dex']   # número do StarianBuilder (ver _leia em starians.json)
     por_id = {x['id']: x for x in lista}
     anterior = lista[pos - 1]
     proximo = lista[(pos + 1) % len(lista)]
@@ -287,14 +286,14 @@ def starian_page(s, lista, fichas=None):
         </p>'''
     familia = ''
     if s.get('familia'):
-        itens = '\n'.join(mini(por_id[f], DEX_INICIO + lista.index(por_id[f]), por_id[f] is s) for f in s['familia'])
+        itens = '\n'.join(mini(por_id[f], por_id[f]['dex'], por_id[f] is s) for f in s['familia'])
         familia = f'''          <section class="sd-side__block" aria-labelledby="familia-titulo">
             <h2 class="sd-side__title" id="familia-titulo">Linha evolutiva</h2>
             <ol class="sd-family">
 {itens}
             </ol>
           </section>'''
-    todos = '\n'.join(mini(x, DEX_INICIO + i, x is s) for i, x in enumerate(lista))
+    todos = '\n'.join(mini(x, x['dex'], x is s) for x in lista)
     fx = (fichas or {}).get(s['id'])
     detalhes = ficha_html(s, fx, fichas or {}) or SOON
     # tipo logo na ficha do topo (é a informação mais procurada)

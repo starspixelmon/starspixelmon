@@ -1,8 +1,9 @@
 {
-  "_leia": "Fonte dos Starians. Cada item vira a página starian-<id>.html (na raiz) ao rodar tools/build.py. A ordem define o número na Dex. Só publique o que já foi anunciado.",
+  "_leia": "Fonte dos Starians. Cada item vira a página /starians/<id> ao rodar tools/build.py. A ordem e o número \"dex\" seguem os arquivos do StarianBuilder (starianbuilder/starians_projeto/projeto_builder/starians/<dex>_<id>.starian.json). Só publique o que já foi anunciado.",
   "starians": [
     {
       "id": "shirlaw",
+      "dex": 2000,
       "nome": "Shirlaw",
       "cor": "green",
       "arte": {
@@ -57,6 +58,7 @@
     },
     {
       "id": "lumi",
+      "dex": 2004,
       "nome": "Lumi",
       "cor": "gold",
       "arte": {
@@ -105,6 +107,7 @@
     },
     {
       "id": "luminix",
+      "dex": 2005,
       "nome": "Luminix",
       "cor": "gold",
       "arte": {
@@ -149,6 +152,7 @@
     },
     {
       "id": "lumistar",
+      "dex": 2006,
       "nome": "Lumistar",
       "cor": "gold",
       "arte": {
@@ -192,7 +196,84 @@
       ]
     },
     {
+      "id": "mouselitte",
+      "dex": 2010,
+      "nome": "Mouselitte",
+      "cor": "sky",
+      "arte": {
+        "src": "img/starians/mouselitte.webp",
+        "w": 794,
+        "h": 794
+      },
+      "tags": [
+        [
+          "Comum",
+          "sky"
+        ]
+      ],
+      "resumo": "Uma das espécies comuns do Stars.",
+      "texto": "Veja de perto no Museu, no Spawn.",
+      "seo": "Mouselitte é um Starian comum do Stars Pixelmon, servidor de Pixelmon com espécies originais. Veja sprites normal e shiny.",
+      "ficha": [
+        [
+          "Categoria",
+          "Comum"
+        ]
+      ],
+      "sprites": [
+        [
+          "Normal",
+          "img/sprites/mouselitte.webp"
+        ],
+        [
+          "Shiny",
+          "img/sprites/shiny/mouselitte.webp"
+        ]
+      ]
+    },
+    {
+      "id": "verdragu",
+      "dex": 2014,
+      "nome": "Verdragu",
+      "cor": "green",
+      "arte": {
+        "src": "img/starians/verdragu.webp",
+        "w": 960,
+        "h": 960
+      },
+      "tags": [
+        [
+          "Comum",
+          "sky"
+        ]
+      ],
+      "resumo": "Uma das espécies comuns do Stars.",
+      "texto": "Veja de perto no Museu, no Spawn.",
+      "seo": "Verdragu é um Starian comum do Stars Pixelmon, servidor de Pixelmon com espécies originais. Veja sprites normal, shiny e selvagem.",
+      "ficha": [
+        [
+          "Categoria",
+          "Comum"
+        ]
+      ],
+      "sprites": [
+        [
+          "Normal",
+          "img/sprites/verdragu.webp"
+        ],
+        [
+          "Shiny",
+          "img/sprites/shiny/verdragu.webp"
+        ],
+        [
+          "Selvagem",
+          "img/sprites/shiny/verdragu-selvagem.webp"
+        ]
+      ]
+    },
+    {
       "id": "owlith",
+      "dex": 2017,
       "nome": "Owlith",
       "cor": "violet",
       "arte": {
@@ -239,81 +320,8 @@
       }
     },
     {
-      "id": "mouselitte",
-      "nome": "Mouselitte",
-      "cor": "sky",
-      "arte": {
-        "src": "img/starians/mouselitte.webp",
-        "w": 794,
-        "h": 794
-      },
-      "tags": [
-        [
-          "Comum",
-          "sky"
-        ]
-      ],
-      "resumo": "Uma das espécies comuns do Stars.",
-      "texto": "Veja de perto no Museu, no Spawn.",
-      "seo": "Mouselitte é um Starian comum do Stars Pixelmon, servidor de Pixelmon com espécies originais. Veja sprites normal e shiny.",
-      "ficha": [
-        [
-          "Categoria",
-          "Comum"
-        ]
-      ],
-      "sprites": [
-        [
-          "Normal",
-          "img/sprites/mouselitte.webp"
-        ],
-        [
-          "Shiny",
-          "img/sprites/shiny/mouselitte.webp"
-        ]
-      ]
-    },
-    {
-      "id": "verdragu",
-      "nome": "Verdragu",
-      "cor": "green",
-      "arte": {
-        "src": "img/starians/verdragu.webp",
-        "w": 960,
-        "h": 960
-      },
-      "tags": [
-        [
-          "Comum",
-          "sky"
-        ]
-      ],
-      "resumo": "Uma das espécies comuns do Stars.",
-      "texto": "Veja de perto no Museu, no Spawn.",
-      "seo": "Verdragu é um Starian comum do Stars Pixelmon, servidor de Pixelmon com espécies originais. Veja sprites normal, shiny e selvagem.",
-      "ficha": [
-        [
-          "Categoria",
-          "Comum"
-        ]
-      ],
-      "sprites": [
-        [
-          "Normal",
-          "img/sprites/verdragu.webp"
-        ],
-        [
-          "Shiny",
-          "img/sprites/shiny/verdragu.webp"
-        ],
-        [
-          "Selvagem",
-          "img/sprites/shiny/verdragu-selvagem.webp"
-        ]
-      ]
-    },
-    {
       "id": "diamore",
+      "dex": 2018,
       "nome": "Diamore",
       "cor": "sky",
       "arte": {
@@ -357,6 +365,7 @@
     },
     {
       "id": "diamunch",
+      "dex": 2019,
       "nome": "Diamunch",
       "cor": "sky",
       "arte": {
