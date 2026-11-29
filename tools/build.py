@@ -26,7 +26,7 @@ import re
 from pathlib import Path
 
 SITE_URL = 'https://starspixelmon.com.br'   # domínio oficial (canonical, sitemap, Open Graph)
-VERSION = '82'                                # suba ao alterar css/style.css ou js/*.js
+VERSION = '83'                                # suba ao alterar css/style.css ou js/*.js
 
 
 ROOT = Path(__file__).resolve().parent.parent

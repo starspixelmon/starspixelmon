@@ -18,8 +18,8 @@
         ]
       ],
       "resumo": "A estrela da Temporada Selvagem.",
-      "texto": "Exclusivo do Passe Premium. Por tempo limitado, há a edição Selvagem: 6 IVs perfeitos, poucas unidades, sem troca.",
-      "seo": "Shirlaw é o Starian exclusivo do Passe Premium da Temporada Selvagem no Stars Pixelmon. Conheça a edição limitada.",
+      "texto": "Exclusivo do Passe Premium da Temporada Selvagem.",
+      "seo": "Shirlaw é o Starian exclusivo do Passe Premium da Temporada Selvagem no Stars Pixelmon. Veja sprites normal e shiny.",
       "ficha": [
         [
           "Categoria",
@@ -32,10 +32,6 @@
         [
           "Onde conseguir",
           "Passe de Batalha Premium"
-        ],
-        [
-          "Edição limitada",
-          "Textura Selvagem, 6 IVs perfeitos, sem troca"
         ]
       ],
       "sprites": [
@@ -46,14 +42,27 @@
         [
           "Shiny",
           "img/sprites/shiny/shirlaw.webp"
-        ],
-        [
-          "Selvagem",
-          "img/sprites/shiny/shirlaw-selvagem.webp"
         ]
       ],
       "compra": {
         "rotulo": "Premium grátis no Beta"
+      },
+      "_revelar_na_abertura": {
+        "_leia": "Edição limitada (Shirlaw Selvagem) oculta durante o Beta. Na abertura oficial, devolva estes valores ao Shirlaw e rode tools/build.py.",
+        "texto": "Exclusivo do Passe Premium. Por tempo limitado, há a edição Selvagem: 6 IVs perfeitos, poucas unidades, sem troca.",
+        "seo": "Shirlaw é o Starian exclusivo do Passe Premium da Temporada Selvagem no Stars Pixelmon. Conheça a edição limitada.",
+        "ficha_linha": [
+          [
+            "Edição limitada",
+            "Textura Selvagem, 6 IVs perfeitos, sem troca"
+          ]
+        ],
+        "sprite": [
+          [
+            "Selvagem",
+            "img/sprites/shiny/shirlaw-selvagem.webp"
+          ]
+        ]
       }
     },
     {
