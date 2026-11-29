@@ -28,6 +28,8 @@ from pathlib import Path
 SITE_URL = 'https://starspixelmon.com.br'   # domínio oficial (canonical, sitemap, Open Graph)
 VERSION = '81'                                # suba ao alterar css/style.css ou js/*.js
 
+DEX_INICIO = 2000                             # número na Dex do 1º Starian da lista (os demais seguem a ordem de starians.json)
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT                                   # o site fica na raiz do projeto (pronto para GitHub Pages)
 TOOLS = ROOT / 'tools'
@@ -172,7 +174,7 @@ def ficha_html(s, f, fichas):
 
     # ── Captura e criação
     if f['spawns']:
-        onde = ''.join(f'<li>{esc(sp["onde"])}. <b>Níveis {esc(sp["niveis"])}</b></li>' for sp in f['spawns'])
+        onde = ''.join(f'<li>{esc(sp["onde"])}.</li>' for sp in f['spawns'])
         onde = f'          <ul class="sd-list">{onde}</ul>'
     else:
         onde = '          <p class="sd-note">Não aparece na natureza.</p>'
@@ -235,7 +237,7 @@ def ficha_html(s, f, fichas):
 
 def starian_page(s, lista, fichas=None):
     pos = lista.index(s)
-    numero = pos + 1
+    numero = DEX_INICIO + pos
     por_id = {x['id']: x for x in lista}
     anterior = lista[pos - 1]
     proximo = lista[(pos + 1) % len(lista)]
@@ -285,14 +287,14 @@ def starian_page(s, lista, fichas=None):
         </p>'''
     familia = ''
     if s.get('familia'):
-        itens = '\n'.join(mini(por_id[f], lista.index(por_id[f]) + 1, por_id[f] is s) for f in s['familia'])
+        itens = '\n'.join(mini(por_id[f], DEX_INICIO + lista.index(por_id[f]), por_id[f] is s) for f in s['familia'])
         familia = f'''          <section class="sd-side__block" aria-labelledby="familia-titulo">
             <h2 class="sd-side__title" id="familia-titulo">Linha evolutiva</h2>
             <ol class="sd-family">
 {itens}
             </ol>
           </section>'''
-    todos = '\n'.join(mini(x, i + 1, x is s) for i, x in enumerate(lista))
+    todos = '\n'.join(mini(x, DEX_INICIO + i, x is s) for i, x in enumerate(lista))
     fx = (fichas or {}).get(s['id'])
     detalhes = ficha_html(s, fx, fichas or {}) or SOON
     # tipo logo na ficha do topo (é a informação mais procurada)

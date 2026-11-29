@@ -2466,7 +2466,7 @@
     ],
     "spawns": [
       {
-        "onde": "No subterrâneo, altura Y … a 30",
+        "onde": "No subterrâneo, abaixo da camada Y: 30",
         "niveis": "5 a 20"
       }
     ],

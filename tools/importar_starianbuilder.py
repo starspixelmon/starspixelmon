@@ -275,8 +275,13 @@ def main():
                 partes.append(', '.join(HORARIOS.get(h, h) for h in c['times']))
             if c.get('weathers'):
                 partes.append('com ' + ', '.join(CLIMAS.get(w, w) for w in c['weathers']))
-            if c.get('min_y') is not None or c.get('max_y') is not None:
-                partes.append(f"altura Y {c.get('min_y') if c.get('min_y') is not None else '…'} a {c.get('max_y') if c.get('max_y') is not None else '…'}")
+            min_y, max_y = c.get('min_y'), c.get('max_y')
+            if min_y is not None and max_y is not None:
+                partes.append(f"altura Y {min_y} a {max_y}")
+            elif max_y is not None:
+                partes.append(f"abaixo da camada Y: {max_y}")   # ex.: Diamore, "No subterrâneo, abaixo da camada Y: 30"
+            elif min_y is not None:
+                partes.append(f"acima da camada Y: {min_y}")
             onde = ', '.join(p for p in partes if p)
             spawns.append({'onde': onde[:1].upper() + onde[1:], 'niveis': f"{s['min_level']} a {s['max_level']}"})
         golpe = None
