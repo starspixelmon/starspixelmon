@@ -26,7 +26,7 @@ window.STARS = {
   },
 
   launcher: '',                                          // A CONFIRMAR: link de download do launcher Stars
-  discord: 'https://discord.gg/8XNCDBH5BE',              // convite do Discord
+  discord: 'https://discord.gg/starspixelmon',           // convite do Discord
   youtube: 'https://www.youtube.com/@starspixelmon',     // A CONFIRMAR (montado a partir do @starspixelmon)
   instagram: 'https://www.instagram.com/starspixelmon',  // A CONFIRMAR
   tiktok: 'https://www.tiktok.com/@starspixelmon'        // A CONFIRMAR

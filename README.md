@@ -4,7 +4,7 @@ Site oficial do **Stars Pixelmon**, servidor brasileiro de Minecraft Java com o 
 
 O grande diferencial do servidor são os **Starians**: espécies originais criadas pelo próprio Stars, que só existem aqui.
 
-**IP do servidor:** `starspixelmon.com.br` · **Site:** [starspixelmon.com.br](https://starspixelmon.com.br) · **Discord:** [discord.gg/8XNCDBH5BE](https://discord.gg/8XNCDBH5BE)
+**IP do servidor:** `starspixelmon.com.br` · **Site:** [starspixelmon.com.br](https://starspixelmon.com.br) · **Discord:** [discord.gg/starspixelmon](https://discord.gg/starspixelmon)
 
 ## O que tem no site
 
