@@ -43,9 +43,9 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/jersey-10-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/css/style.css?v=84">
+<link rel="stylesheet" href="/css/style.css?v=85">
 <script>document.documentElement.classList.add('js');</script>
-<script src="/js/transicoes.js?v=84"></script>
+<script src="/js/transicoes.js?v=85"></script>
 <!-- /@head -->
     <script type="application/ld+json">
 {
@@ -254,7 +254,7 @@
           <!-- Starian novo: adicione em tools/data/starians.json, rode tools/build.py e copie um card abaixo -->
           <ul class="dex" id="dex-grid" data-carousel aria-label="Starians">
             <li class="starian tile tile--green" data-group="premium">
-              <div class="starian__art"><img src="/img/starians/shirlaw.webp"
+              <div class="starian__art starian__art--big"><img src="/img/starians/shirlaw.webp"
                   srcset="/img/starians/shirlaw-480.webp 480w, /img/starians/shirlaw.webp 960w"
                   sizes="(min-width: 1080px) 17rem, (min-width: 760px) 31vw, 46vw" width="960" height="730"
                   alt="Shirlaw" loading="lazy" decoding="async"><img class="starian__sprite px"
@@ -297,7 +297,7 @@
               </div>
             </li>
             <li class="starian tile tile--gold" data-group="inicial">
-              <div class="starian__art"><img src="/img/starians/lumistar.webp"
+              <div class="starian__art starian__art--big"><img src="/img/starians/lumistar.webp"
                   srcset="/img/starians/lumistar-480.webp 480w, /img/starians/lumistar.webp 960w"
                   sizes="(min-width: 1080px) 17rem, (min-width: 760px) 31vw, 46vw" width="960" height="960"
                   alt="Lumistar" loading="lazy" decoding="async"><img class="starian__sprite px"
@@ -325,7 +325,7 @@
               </div>
             </li>
             <li class="starian tile tile--green" data-group="comum">
-              <div class="starian__art"><img src="/img/starians/verdragu.webp"
+              <div class="starian__art starian__art--big"><img src="/img/starians/verdragu.webp"
                   srcset="/img/starians/verdragu-480.webp 480w, /img/starians/verdragu.webp 960w"
                   sizes="(min-width: 1080px) 17rem, (min-width: 760px) 31vw, 46vw" width="960" height="960"
                   alt="Verdragu" loading="lazy" decoding="async"><img class="starian__sprite px"
@@ -339,7 +339,7 @@
               </div>
             </li>
             <li class="starian tile tile--violet" data-group="premium">
-              <div class="starian__art"><img src="/img/starians/owlith.webp"
+              <div class="starian__art starian__art--big"><img src="/img/starians/owlith.webp"
                   srcset="/img/starians/owlith-480.webp 480w, /img/starians/owlith.webp 960w"
                   sizes="(min-width: 1080px) 17rem, (min-width: 760px) 31vw, 46vw" width="960" height="960" alt="Owlith"
                   loading="lazy" decoding="async"><img class="starian__sprite px" src="/img/sprites/owlith.webp"
@@ -781,8 +781,8 @@
             <!-- Bento: banner inteiro (proporção original) + prêmios ao lado; regras e botão embaixo -->
             <div class="bento" data-reveal>
               <figure class="art bento__map">
-                <img src="/img/banners/torneio.webp"
-                  srcset="/img/banners/torneio-800.webp 800w, /img/banners/torneio.webp 1600w"
+                <img src="/img/banners/torneio.webp?v=top8"
+                  srcset="/img/banners/torneio-800.webp?v=top8 800w, /img/banners/torneio.webp?v=top8 1600w"
                   sizes="(min-width: 1024px) 46rem, 92vw" width="1600" height="842"
                   alt="Torneio Beta do Stars Pixelmon, com o Starian Lumistar" loading="lazy" decoding="async">
               </figure>
@@ -800,7 +800,7 @@
                 <div class="info__head"><img class="px" src="/img/px/arena.webp" width="16" height="16" alt="">
                   <h3>Quem joga</h3>
                 </div>
-                <p>VIPs e o TOP 8 de Star Points. Desempate: quem tiver mais Star Coins.</p>
+                <p>TOP 8 de Star Points e os VIPs. Desempate: quem tiver mais Star Coins.</p>
               </li>
               <li class="info tile tile--violet" data-reveal>
                 <div class="info__head"><img class="px" src="/img/px/relogio.webp" width="16" height="16" alt="">
@@ -1035,8 +1035,8 @@
     </dialog>
 
     <!-- @scripts -->
-<script src="/js/space.js?v=84" defer></script>
-<script src="/js/main.js?v=84" defer></script>
+<script src="/js/space.js?v=85" defer></script>
+<script src="/js/main.js?v=85" defer></script>
 <!-- /@scripts -->
   </body>
 
