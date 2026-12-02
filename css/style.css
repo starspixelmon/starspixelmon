@@ -734,7 +734,8 @@ a.tile:hover, button.tile:hover { transform: translateY(-4px); }
 .starian__art img { width: 82%; filter: drop-shadow(0 6px 0 rgba(3, 4, 18, .45)); transition: transform .5s var(--ease); }
 .starian:hover .starian__art img { transform: scale(1.07) rotate(-2deg); }
 /* artes com mais respiro no PNG: um pouco maiores no card */
-.starian__art--big > img:not(.starian__sprite) { width: 96%; }
+/* --zoom compensa a margem transparente do PNG, até a arte encostar nas bordas como a do Owlith */
+.starian__art--big > img:not(.starian__sprite) { width: 96%; scale: var(--zoom, 1); }
 .starian__art .starian__sprite { position: absolute; left: .45rem; bottom: .45rem; width: 32px; height: 32px; filter: drop-shadow(2px 2px 0 var(--ink)); transform: none; }
 .starian__body { display: grid; gap: .5rem; padding: 1rem 1rem 1rem; }
 .starian__no { font-family: var(--pixel); font-size: .85rem; color: var(--meta); }
