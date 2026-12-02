@@ -1645,7 +1645,7 @@
       {
         "titulo": "Trapper Utility",
         "item": "Air Balloon",
-        "habilidade": "",
+        "habilidade": "Magnet Pull",
         "natureza": "",
         "evs": "92 HP / 192 SpA / 224 Spe",
         "ivs": "",
@@ -1655,7 +1655,7 @@
           "Rapid Spin",
           "Taunt / Stealth Rock / Spikes"
         ],
-        "texto": "Mouselitte @ Air Balloon\nEVs: 92 HP / 192 SpA / 224 Spe\nTera Type: Grass\n- Overheat\n- Volt Switch\n- Rapid Spin\n- Taunt / Stealth Rock / Spikes"
+        "texto": "Mouselitte @ Air Balloon\nAbility: Magnet Pull\nEVs: 92 HP / 192 SpA / 224 Spe\nTera Type: Grass\n- Overheat\n- Volt Switch\n- Rapid Spin\n- Taunt / Stealth Rock / Spikes"
       }
     ]
   },
