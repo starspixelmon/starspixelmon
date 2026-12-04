@@ -5,7 +5,7 @@
    - Endereços que começam com https:// abrem em nova aba.
    ══════════════════════════════════════════════════════════════════════════ */
 window.STARS = {
-  ip: 'starspixelmon.com.br',                            // A CONFIRMAR: endereço para entrar no servidor
+  ip: 'jogar.starspixelmon.com.br',                      // endereço para entrar no servidor
 
   /* LOJA OFICIAL (parceira). Todo botão de compra do site leva para cá. */
   loja: 'https://loja.starspixelmon.com.br',             // loja oficial (CentralCart, no domínio próprio)
