@@ -635,9 +635,6 @@ a.tile:hover, button.tile:hover { transform: translateY(-4px); }
 .step .ip__box { margin-top: .75rem; }
 /* Como jogar: faixa "Versões alternativas do launcher" no pé do card.
    Cada sistema é um bloco com dois botões grandes (instalador e .zip), fáceis de tocar no celular. */
-.step .dl__hint { margin-top: .5rem; font-size: .85rem; color: var(--meta); }
-.dl__hint a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
-.dl__hint a:hover { color: var(--gold-soft); }
 .dl { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px dashed rgba(201, 155, 255, .25); scroll-margin-top: 6rem; }
 .dl__title { font-family: var(--pixel); font-weight: 700; font-size: .95rem; color: var(--muted); text-transform: uppercase; }
 .dl__lead { margin-top: .2rem; font-size: .85rem; color: var(--meta); }
