@@ -27,7 +27,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/jersey-10-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/css/style.css?v=91">
+<link rel="stylesheet" href="/css/style.css?v=92">
 <script>document.documentElement.classList.add('js');</script>
 <script src="/js/transicoes.js?v=86"></script>
 <!-- /@head -->
@@ -158,25 +158,14 @@
               <div>
                 <h3>Baixe o launcher</h3>
                 <p>Instale o launcher oficial do Stars.</p>
-                <div class="dl" id="download" data-dl>
-                  <div class="dl__tabs" role="tablist" aria-label="Escolha o seu sistema">
-                    <button class="dl__tab" type="button" role="tab" id="dl-tab-win" aria-controls="dl-win" aria-selected="true">Windows</button>
-                    <button class="dl__tab" type="button" role="tab" id="dl-tab-mac" aria-controls="dl-mac" aria-selected="false" tabindex="-1">macOS</button>
-                    <button class="dl__tab" type="button" role="tab" id="dl-tab-linux" aria-controls="dl-linux" aria-selected="false" tabindex="-1">Linux</button>
+                <div class="dl" id="download">
+                  <div class="dl__row">
+                    <a class="btn btn--ghost btn--sm" href="https://starspixelmon.com.br/download/LauncherStars-Windowns/StarsPixelmon-1.0.0.exe" download>Windows</a>
+                    <a class="btn btn--ghost btn--sm" href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-1.0.0-arm64.dmg" download>macOS</a>
+                    <a class="btn btn--ghost btn--sm" href="https://starspixelmon.com.br/download/LauncherStars-linux/StarsPixelmon-1.0.0.AppImage" download>Linux</a>
                   </div>
-                  <div class="dl__panel" id="dl-win" role="tabpanel" aria-labelledby="dl-tab-win">
-                    <a class="btn btn--play btn--sm dl__btn" href="https://starspixelmon.com.br/download/LauncherStars-Windowns/StarsPixelmon-1.0.0.exe" download><svg aria-hidden="true"><use href="#i-download"/></svg>Baixar para Windows</a>
-                    <p class="dl__alt">Instalador .exe · <a href="https://starspixelmon.com.br/download/LauncherStars-Windowns/StarsPixelmon-win.zip" download>baixar .zip</a></p>
-                  </div>
-                  <div class="dl__panel" id="dl-mac" role="tabpanel" aria-labelledby="dl-tab-mac" hidden>
-                    <a class="btn btn--play btn--sm dl__btn" href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-1.0.0-arm64.dmg" download><svg aria-hidden="true"><use href="#i-download"/></svg>Apple Silicon (M1+)</a>
-                    <a class="btn btn--ghost btn--sm dl__btn" href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-1.0.0-x64.dmg" download><svg aria-hidden="true"><use href="#i-download"/></svg>Mac com Intel</a>
-                    <p class="dl__alt">Instalador .dmg · .zip: <a href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-mac-arm64.zip" download>Apple Silicon</a> · <a href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-mac-x64.zip" download>Intel</a></p>
-                  </div>
-                  <div class="dl__panel" id="dl-linux" role="tabpanel" aria-labelledby="dl-tab-linux" hidden>
-                    <a class="btn btn--play btn--sm dl__btn" href="https://starspixelmon.com.br/download/LauncherStars-linux/StarsPixelmon-1.0.0.AppImage" download><svg aria-hidden="true"><use href="#i-download"/></svg>Baixar para Linux</a>
-                    <p class="dl__alt">Arquivo .AppImage · <a href="https://starspixelmon.com.br/download/LauncherStars-linux/StarsPixelmon-linux.zip" download>baixar .zip</a></p>
-                  </div>
+                  <p class="dl__alt">Mac com Intel: <a href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-1.0.0-x64.dmg" download>baixe aqui</a>.</p>
+                  <p class="dl__alt">Versões .zip: <a href="https://starspixelmon.com.br/download/LauncherStars-Windowns/StarsPixelmon-win.zip" download>Windows</a> · <a href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-mac-arm64.zip" download>macOS</a> · <a href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-mac-x64.zip" download>Mac Intel</a> · <a href="https://starspixelmon.com.br/download/LauncherStars-linux/StarsPixelmon-linux.zip" download>Linux</a></p>
                 </div>
               </div>
             </li>
@@ -418,7 +407,7 @@
 <!-- /@footer -->
 <!-- @scripts -->
 <script src="/js/space.js?v=86" defer></script>
-<script src="/js/main.js?v=87" defer></script>
+<script src="/js/main.js?v=88" defer></script>
 <!-- /@scripts -->
 </body>
 </html>
