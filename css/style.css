@@ -847,7 +847,7 @@ a.tile:hover, button.tile:hover { transform: translateY(-4px); }
 .vip:hover .vip__badge { transform: rotate(-6deg) scale(1.05); }
 .vip h3 { font-family: var(--pixel); font-weight: 700; font-size: 1.8rem; color: var(--accent, var(--frame)); text-transform: uppercase; text-shadow: 2px 2px 0 var(--ink); line-height: 1; }
 .vip__period { margin-top: .25rem; font-size: .85rem; color: var(--meta); }
-.vip h3:not(:has(+ .vip__period)) { margin-bottom: calc(.25rem + .85rem * 1.6); } /* sem legenda de período (Beta): mantém o mesmo espaço */
+.vip h3:not(:has(+ .vip__period)) { margin-bottom: 1rem; } /* sem legenda de período (Beta): conteúdo sobe, alinhado no topo */
 .vip .price { align-self: center; margin: 1rem 0; font-size: 1.4rem; }
 .vip ul { display: grid; gap: .5rem; text-align: left; font-size: .88rem; color: var(--text); }
 .vip li { display: flex; gap: .5rem; line-height: 1.35; }
