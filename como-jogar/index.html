@@ -27,7 +27,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/jersey-10-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/css/style.css?v=89">
+<link rel="stylesheet" href="/css/style.css?v=90">
 <script>document.documentElement.classList.add('js');</script>
 <script src="/js/transicoes.js?v=86"></script>
 <!-- /@head -->
@@ -157,8 +157,29 @@
               <span class="step__n" aria-hidden="true">1</span>
               <div>
                 <h3>Baixe o launcher</h3>
-                <p>Instale o launcher oficial do Stars.</p>
-                <a class="link-more" href="/#faq" data-link="launcher">Baixar launcher<svg aria-hidden="true"><use href="#i-download"/></svg></a>
+                <p>Instale o launcher oficial do Stars. Escolha o seu sistema:</p>
+                <ul class="dl-list" id="download" aria-label="Downloads do launcher">
+                  <li class="dl">
+                    <span class="dl__os">Windows</span>
+                    <a class="link-more dl__main" href="https://starspixelmon.com.br/download/LauncherStars-Windowns/StarsPixelmon-1.0.0.exe" download>Baixar .exe<svg aria-hidden="true"><use href="#i-download"/></svg></a>
+                    <a class="dl__zip" href="https://starspixelmon.com.br/download/LauncherStars-Windowns/StarsPixelmon-win.zip" download aria-label="Windows, versão zipada">.zip</a>
+                  </li>
+                  <li class="dl">
+                    <span class="dl__os">macOS <small>Apple Silicon (M1 ou mais novo)</small></span>
+                    <a class="link-more dl__main" href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-1.0.0-arm64.dmg" download>Baixar .dmg<svg aria-hidden="true"><use href="#i-download"/></svg></a>
+                    <a class="dl__zip" href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-mac-arm64.zip" download aria-label="macOS Apple Silicon, versão zipada">.zip</a>
+                  </li>
+                  <li class="dl">
+                    <span class="dl__os">macOS <small>Intel</small></span>
+                    <a class="link-more dl__main" href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-1.0.0-x64.dmg" download>Baixar .dmg<svg aria-hidden="true"><use href="#i-download"/></svg></a>
+                    <a class="dl__zip" href="https://starspixelmon.com.br/download/LauncherStars-MacOS/StarsPixelmon-mac-x64.zip" download aria-label="macOS Intel, versão zipada">.zip</a>
+                  </li>
+                  <li class="dl">
+                    <span class="dl__os">Linux</span>
+                    <a class="link-more dl__main" href="https://starspixelmon.com.br/download/LauncherStars-linux/StarsPixelmon-1.0.0.AppImage" download>Baixar .AppImage<svg aria-hidden="true"><use href="#i-download"/></svg></a>
+                    <a class="dl__zip" href="https://starspixelmon.com.br/download/LauncherStars-linux/StarsPixelmon-linux.zip" download aria-label="Linux, versão zipada">.zip</a>
+                  </li>
+                </ul>
               </div>
             </li>
             <li class="step">

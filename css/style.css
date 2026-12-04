@@ -633,6 +633,23 @@ a.tile:hover, button.tile:hover { transform: translateY(-4px); }
 .step p { margin-top: .25rem; color: var(--muted); font-size: .95rem; }
 .step .link-more { margin-top: .5rem; font-size: .95rem; }
 .step .ip__box { margin-top: .75rem; }
+/* Como jogar, passo 1: um download por sistema (instalador + versão zipada) */
+.dl-list { display: grid; gap: .5rem; margin-top: .75rem; }
+.dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .15rem .75rem;
+  padding: .6rem .75rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, .05);
+  box-shadow: inset 0 0 0 2px rgba(201, 155, 255, .18);
+}
+.dl__os { grid-column: 1 / -1; font-weight: 700; color: var(--white); font-size: .95rem; line-height: 1.3; }
+.dl__os small { font-weight: 400; color: var(--meta); font-size: .8rem; }
+.step .dl__main { margin-top: 0; font-size: .9rem; }
+.dl__zip { justify-self: end; font-size: .85rem; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.dl__zip:hover { color: var(--gold-soft); }
 @media (min-width: 1100px) {
   .steps-card--wide .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--grid-x); }
   .steps-card--wide .step { grid-template-columns: minmax(0, 1fr); align-content: start; }   /* número em cima: sobra largura para o IP */
