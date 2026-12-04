@@ -849,6 +849,7 @@ a.tile:hover, button.tile:hover { transform: translateY(-4px); }
 .vip__period { margin-top: .25rem; font-size: .85rem; color: var(--meta); }
 .vip h3:not(:has(+ .vip__period)) { margin-bottom: 1rem; } /* sem legenda de período (Beta): conteúdo sobe, alinhado no topo */
 .vip .price { align-self: center; margin: 1rem 0; font-size: 1.4rem; }
+.vip h3 + .price { margin-top: 0; }   /* "Após o Beta" do Lunar alinhado com os benefícios dos vizinhos */
 .vip ul { display: grid; gap: .5rem; text-align: left; font-size: .88rem; color: var(--text); }
 .vip li { display: flex; gap: .5rem; line-height: 1.35; }
 .vip li img { width: 16px; height: 16px; margin-top: .25rem; flex: none; }
