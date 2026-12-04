@@ -1433,7 +1433,7 @@
     "evolui_para": [],
     "spawns": [
       {
-        "onde": "Em construções, altura Y 60 a 80",
+        "onde": "No chão, em bioma de planície",
         "niveis": "10 a 35"
       }
     ],
