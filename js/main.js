@@ -53,6 +53,32 @@ window.STARS = {
     if (url) openOutside(a, url);
   });
 
+  /* ══════════ DOWNLOAD DO LAUNCHER (Como jogar): abas por sistema, abre já no sistema do visitante ══════════ */
+  $$('[data-dl]').forEach(box => {
+    const tabs = $$('[role="tab"]', box);
+    const show = (tab, focus) => {
+      tabs.forEach(t => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', on);
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) tab.focus();
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => show(t));
+      t.addEventListener('keydown', e => {
+        const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (d) { e.preventDefault(); show(tabs[(i + d + tabs.length) % tabs.length], true); }
+      });
+    });
+    const ua = navigator.userAgent.toLowerCase();
+    const os = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || ua).toLowerCase();
+    const id = /mac/.test(os) && !/iphone|ipad/.test(ua) ? 'dl-tab-mac'
+      : /linux|x11/.test(os) && !/android/.test(ua) ? 'dl-tab-linux' : null;
+    if (id) show(document.getElementById(id));
+  });
+
   /* data-loja="" (loja) ou data-loja="vip-lunar" (item): leva à loja oficial */
   $$('[data-loja]').forEach(a => {
     const key = a.dataset.loja;
