@@ -633,17 +633,41 @@ a.tile:hover, button.tile:hover { transform: translateY(-4px); }
 .step p { margin-top: .25rem; color: var(--muted); font-size: .95rem; }
 .step .link-more { margin-top: .5rem; font-size: .95rem; }
 .step .ip__box { margin-top: .75rem; }
-/* Como jogar: faixa "Versões alternativas do launcher" no pé do card, um sistema por coluna */
-.dl { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px dashed rgba(201, 155, 255, .25); }
-.dl__title { font-size: .8rem; font-weight: 700; color: var(--meta); text-transform: uppercase; letter-spacing: .06em; }
-.dl__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-top: .75rem; }
-@media (min-width: 760px) { .dl__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.dl__item { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; padding: .65rem .9rem; border-radius: 10px; background: rgba(0, 0, 0, .22); box-shadow: inset 0 0 0 2px rgba(201, 155, 255, .16); }
-.dl__os { font-weight: 700; font-size: .9rem; color: var(--white); line-height: 1.25; }
-.dl__os small { display: block; font-weight: 400; font-size: .75rem; color: var(--meta); }
-.dl__files { display: flex; gap: .75rem; flex: none; font-size: .85rem; }
-.dl__files a { color: var(--gold); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
-.dl__files a:hover { color: var(--gold-soft); }
+/* Como jogar: faixa "Versões alternativas do launcher" no pé do card.
+   Cada sistema é um bloco com dois botões grandes (instalador e .zip), fáceis de tocar no celular. */
+.step .dl__hint { margin-top: .5rem; font-size: .85rem; color: var(--meta); }
+.dl__hint a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.dl__hint a:hover { color: var(--gold-soft); }
+.dl { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px dashed rgba(201, 155, 255, .25); scroll-margin-top: 6rem; }
+.dl__title { font-family: var(--pixel); font-weight: 700; font-size: 1.1rem; color: var(--white); text-transform: uppercase; }
+.dl__lead { margin-top: .25rem; font-size: .9rem; color: var(--muted); }
+.dl__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; margin-top: 1rem; }
+@media (min-width: 560px) { .dl__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .dl__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.dl__item { display: flex; flex-direction: column; gap: .75rem; padding: 1rem; border-radius: 12px; background: rgba(0, 0, 0, .22); box-shadow: inset 0 0 0 2px rgba(201, 155, 255, .16); }
+.dl__os { font-weight: 700; font-size: 1rem; color: var(--white); line-height: 1.25; }
+.dl__os small { display: block; margin-top: .1rem; font-weight: 400; font-size: .8rem; color: var(--meta); }
+.dl__files { display: grid; grid-template-columns: 1.4fr 1fr; gap: .5rem; margin-top: auto; }
+.dl__file {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  min-height: 2.75rem;   /* alvo de toque confortável */
+  padding: .5rem .6rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: .9rem;
+  color: var(--white);
+  background: var(--plum);
+  box-shadow: 0 0 0 2px var(--violet);
+  transition: transform .2s var(--ease), background-color .2s, color .2s;
+}
+.dl__file svg { width: 1em; height: 1em; flex: none; }
+.dl__file:hover { transform: translateY(-2px); background: var(--deep); }
+.dl__file--main { color: var(--deep); background: var(--gold); box-shadow: 0 0 0 2px var(--ink); }
+.dl__file--main:hover { color: var(--deep); background: var(--gold-soft); }
+.dl__file:focus-visible { outline: 2px solid var(--lilac); outline-offset: 3px; }
 @media (min-width: 1100px) {
   .steps-card--wide .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--grid-x); }
   .steps-card--wide .step { grid-template-columns: minmax(0, 1fr); align-content: start; }   /* número em cima: sobra largura para o IP */
