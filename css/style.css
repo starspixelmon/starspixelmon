@@ -509,7 +509,7 @@ a.tile:hover, button.tile:hover { transform: translateY(-4px); }
   background: var(--ink);
   box-shadow: 0 0 0 2px var(--indigo);
 }
-.ip__box code { min-width: 0; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: clamp(.72rem, 3.3vw, .95rem); color: var(--gold-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ip__box code { flex: none; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: clamp(.72rem, 3.3vw, .95rem); color: var(--gold-soft); white-space: nowrap; }   /* o IP aparece sempre inteiro: quem cede espaço é o botão e o tamanho da letra */
 .ip__box .copy { flex: none; white-space: nowrap; }
 /* celular estreito: o botão vira só o ícone (o texto continua para leitores de tela), sobrando espaço para o IP inteiro */
 @media (max-width: 479px) {
@@ -640,6 +640,19 @@ a.tile:hover, button.tile:hover { transform: translateY(-4px); }
 .step p { margin-top: .25rem; color: var(--muted); font-size: .95rem; }
 .step .link-more { margin-top: .5rem; font-size: .95rem; }
 .step .ip__box { margin-top: .75rem; }
+/* IP dentro do passo 3 (Como jogar): a coluna é estreita, então o botão vira só o ícone e a letra acompanha a largura */
+.step > div { container-type: inline-size; }
+@container (max-width: 24rem) {
+  .ip__box { padding-left: .75rem; }
+  .ip__box .copy { padding: .4rem .55rem; }
+  .ip__box .copy span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .ip__box code { font-size: clamp(.6rem, calc(6.4cqi - 4.6px), .85rem); }
+}
+/* celular/tablet: os passos ficam em pilha com o número ao lado; a caixa do IP usa também a largura embaixo do número */
+@media (max-width: 1099px) {
+  .step .ip__box { margin-left: -3.6rem; }
+  @container (max-width: 24rem) { .step .ip__box code { font-size: clamp(.6rem, calc(6.4cqi - 1px), .85rem); } }
+}
 /* Como jogar: faixa "Versões alternativas do launcher" no pé do card.
    Cada sistema é um bloco com dois botões grandes (instalador e .zip), fáceis de tocar no celular. */
 .dl { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px dashed rgba(201, 155, 255, .25); scroll-margin-top: 6rem; }
