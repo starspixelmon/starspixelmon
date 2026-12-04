@@ -500,7 +500,7 @@ a.tile:hover, button.tile:hover { transform: translateY(-4px); }
 .ip__label { font-family: var(--pixel); font-weight: 700; color: var(--white); text-transform: uppercase; font-size: 1rem; }
 .ip__box {
   display: inline-flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;   /* IP e "Copiar IP" sempre na mesma linha, em qualquer tela */
   max-width: 100%;
   align-items: center;
   gap: .5rem;
@@ -509,7 +509,14 @@ a.tile:hover, button.tile:hover { transform: translateY(-4px); }
   background: var(--ink);
   box-shadow: 0 0 0 2px var(--indigo);
 }
-.ip__box code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .95rem; color: var(--gold-soft); overflow-wrap: anywhere; }
+.ip__box code { min-width: 0; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: clamp(.72rem, 3.3vw, .95rem); color: var(--gold-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ip__box .copy { flex: none; white-space: nowrap; }
+/* celular estreito: o botão vira só o ícone (o texto continua para leitores de tela), sobrando espaço para o IP inteiro */
+@media (max-width: 479px) {
+  .ip__box { padding-left: .75rem; }
+  .ip__box .copy { padding: .4rem .55rem; }
+  .ip__box .copy span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
 .copy {
   display: inline-flex;
   align-items: center;
